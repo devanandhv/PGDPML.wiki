@@ -8,9 +8,9 @@ Last edited by: Devanandh, 24/02/2019
 
 ---------------------------------------------------------------------------------------------
 
-1) Master Dataframe                                             -> city_df
+1) Master Dataframe                                             -> house_df
 
-2) Cleaned dataframe(missing value& outlier treated df)         -> city_clean_df
+2) Cleaned dataframe(missing value& outlier treated df)         -> house_clean_df
 
 3) 
 
